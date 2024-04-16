@@ -1,0 +1,6 @@
+jupyter
+matplotlib
+numpy
+pandas>=2.0
+scikit-learn>=1.4
+seaborn>=0.13
